@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Cover Design</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #e8e6df;
+            font-family: Georgia, serif;
+        }
+
+        .book {
+            width: 340px;
+            height: 480px;
+            background: linear-gradient(
+                90deg,
+                #102e27,
+                #285642 12%,
+                #315e49
+            );
+            color: white;
+            text-align: center;
+            padding: 25px;
+            border: 5px solid #d5ae70;
+            border-left: 12px solid #c49a5b;
+            box-shadow:
+                8px 8px 0 #9b7848,
+                15px 18px 25px #777;
+            position: relative;
+            border-radius: 3px 7px 7px 3px;
+            transform: perspective(900px) rotateY(-5deg);
+        }
+
+        .top-text {
+            color: #e8c98b;
+            font-size: 13px;
+            letter-spacing: 4px;
+            margin-top: 15px;
+        }
+
+        h1 {
+            font-size: 36px;
+            line-height: 1.2;
+            margin-top: 25px;
+            color: #f7e7c1;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            margin-top: 12px;
+            color: #e2d4b7;
+            letter-spacing: 2px;
+        }
+
+        .illustration {
+            width: 100%;
+            height: 190px;
+            margin-top: 25px;
+        }
+
+        .bottom-text {
+            color: #e8c98b;
+            font-size: 12px;
+            letter-spacing: 3px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="book">
+
+        <p class="top-text">A JOURNEY THROUGH</p>
+
+        <h1>THE<br>GREEN<br>HORIZON</h1>
+
+        <p class="subtitle">Discover the beauty of nature</p>
+
+        <div class="illustration">
+            <svg viewBox="0 0 300 190" width="100%" height="100%">
+                <circle cx="150" cy="65" r="35" fill="#e8bd70"/>
+
+                <path d="M0 135 L75 55 L145 135 Z" fill="#829b7a"/>
+                <path d="M75 135 L160 45 L250 135 Z" fill="#66876d"/>
+                <path d="M170 135 L240 70 L300 135 Z" fill="#496f59"/>
+
+                <path d="M0 135 Q70 110 150 140 Q220 110 300 140 L300 190 L0 190 Z"
+                    fill="#244c3b"/>
+
+                <path d="M25 190 L65 110 L105 190 Z" fill="#173c30"/>
+                <path d="M190 190 L235 105 L280 190 Z" fill="#173c30"/>
+
+                <path d="M65 110 L65 175" stroke="#d5ae70" stroke-width="4"/>
+                <path d="M235 105 L235 175" stroke="#d5ae70" stroke-width="4"/>
+            </svg>
+        </div>
+
+        <p class="bottom-text">EXPLORE • DREAM • DISCOVER</p>
+
+    </div>
+
+</body>
+</html>
